@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Documentos por Pagar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Gestión de Documentos por Pagar</h1>
+    </header>
+
+    <main class="container">
+        <section class="login-box">
+            <h2>Registro de Documento</h2>
+
+            <form action="pago.html" method="get">
+                <div class="form-group">
+                    <label for="proveedor">Proveedor</label>
+                    <input type="text" id="proveedor" name="proveedor" placeholder="Ingrese proveedor" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de Documento</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Seleccione tipo</option>
+                        <option value="factura">Factura</option>
+                        <option value="boleta">Boleta</option>
+                        <option value="recibo">Recibo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="monto">Monto</label>
+                    <input type="number" id="monto" name="monto" placeholder="Monto total" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de Emisión</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Enviar a Tesorería</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Prototipo Funcional - Sistema de Pago a Proveedores</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Procesamiento de Pago</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Procesamiento de Pago a Proveedores</h1>
+    </header>
+
+    <main class="container">
+        <section class="login-box">
+            <h2>Revisión del Documento</h2>
+
+            <div class="form-group">
+                <label>Proveedor</label>
+                <input type="text" value="Proveedor registrado" disabled>
+            </div>
+
+            <div class="form-group">
+                <label>Tipo de Documento</label>
+                <input type="text" value="Factura" disabled>
+            </div>
+
+            <div class="form-group">
+                <label>Monto</label>
+                <input type="text" value="S/ 0.00" disabled>
+            </div>
+
+            <div class="form-group">
+                <label>Estado del Documento</label>
+                <input type="text" value="Pendiente de Pago" disabled>
+            </div>
+
+            <form action="confirmacion.html" method="get">
+                <div class="form-actions">
+                    <button type="submit">Procesar Pago</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Prototipo Funcional - Sistema de Pago a Proveedores</p>
+    </footer>
+
+</body>
+</html>

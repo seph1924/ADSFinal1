@@ -1,0 +1,132 @@
+/* =============================
+   styles.css
+   Prototipo Funcional - Sistema de Pago a Proveedores
+   ============================= */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* =============================
+   Encabezado
+   ============================= */
+
+.header {
+    background-color: #1f2933;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+/* =============================
+   Contenedor principal
+   ============================= */
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* =============================
+   Caja de Login
+   ============================= */
+
+.login-box {
+    background-color: #ffffff;
+    padding: 30px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* =============================
+   Formularios
+   ============================= */
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #1f2933;
+}
+
+/* =============================
+   Botones
+   ============================= */
+
+.form-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-actions button {
+    background-color: #1f2933;
+    color: #ffffff;
+    border: none;
+    padding: 10px 25px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-actions button:hover {
+    background-color: #374151;
+}
+
+/* =============================
+   Pie de página
+   ============================= */
+
+.footer {
+    background-color: #e5e7eb;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #555;
+}
